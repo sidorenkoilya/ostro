@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090807">
+  <meta name="description" content="СЛЬОЗИ — крафтові гострі соуси, мариновані перці, авторські делікатеси та подарункові набори.">
+  <title>СЛЬОЗИ — крафтові гострі соуси та делікатеси</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ember-layer" aria-hidden="true"></div>
+  <div class="topline"><span>КРАФТОВІ ГОСТРІ СОУСИ ТА ДЕЛІКАТЕСИ</span><span>ЗРОБЛЕНО ДЛЯ ТИХ, ХТО ЛЮБИТЬ ГОСТРІШЕ</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="СЛЬОЗИ — на головну">
+      <span class="brand-mark">☠</span><span><b>СЛЬОЗИ</b><small>КРАФТОВІ ГОСТРІ СОУСИ</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Головна</a><a href="#catalog">Продукція</a><a href="#sets">Набори</a><a href="#about">Про нас</a><a href="#delivery">Доставка</a><a href="#contacts">Контакти</a>
+    </nav>
+    <a class="phone-link" href="tel:+380638417206"><span>☎</span> +380 63 841 72 06</a>
+    <button class="cart-button" id="cartButton" aria-label="Кошик">🛒 <i id="cartCount">0</i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-fire"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> ГОСТРІСТЬ ІЗ ХАРАКТЕРОМ</div>
+        <h1>СЛЬОЗИ<br><em>СПРАВЖНІХ</em><br>ЧОЛОВІКІВ</h1>
+        <p class="hero-sub">Крафтові гострі соуси, перці та незвичайні смакові поєднання.</p>
+        <div class="warning-brush"><strong>ВИ БУДЕТЕ ПЛАКАТИ.</strong><small>МИ ПОПЕРЕДЖАЛИ.</small></div>
+        <a class="btn btn-fire" href="#catalog"><span>♨</span> ОБРАТИ СВІЙ ВОГОНЬ <b>↗</b></a>
+        <div class="hero-note">МАЛІ ПАРТІЇ · ВИРАЗНИЙ СМАК · СЕРЙОЗНА ГОСТРОТА</div>
+      </div>
+      <div class="hero-visual">
+        <img src="img/hero-products.jpg" alt="Крафтові гострі перці та соуси в банках">
+        <div class="hero-sticker"><span>ОБЕРЕЖНО</span><b>ПЕКЕЛЬНО<br>ГОСТРО</b></div>
+      </div>
+      <div class="hero-bottomline"><span>01 / 05</span><span>СМАК, ЯКИЙ НЕ ЗАБУВАЄТЬСЯ</span><span>↓ ГОРТАЙ НИЖЧЕ</span></div>
+    </section>
+
+    <section class="benefits">
+      <div class="benefit"><span>♨</span><div><b>КРАФТОВЕ ВИРОБНИЦТВО</b><small>Невеликі партії</small></div></div>
+      <div class="benefit"><span>♧</span><div><b>ЯСКРАВІ СМАКИ</b><small>Не лише гострота</small></div></div>
+      <div class="benefit"><span>♜</span><div><b>РІЗНІ РІВНІ ГОСТРОТИ</b><small>Обирай свій рівень</small></div></div>
+      <div class="benefit"><span>🎁</span><div><b>ПОДАРУНКОВІ НАБОРИ</b><small>Для особливих людей</small></div></div>
+      <div class="benefit"><span>🚚</span><div><b>ДОСТАВКА</b><small>Умови — під час замовлення</small></div></div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading">
+        <div class="eyebrow">КОЛЕКЦІЯ СМАКІВ</div>
+        <h2>НАША <em>ПРОДУКЦІЯ</em></h2>
+        <p>Від пекельного перцю до ніжного вершкового соусу. Обирай не тільки гостроту — обирай характер.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Усе</button>
+        <button class="filter" data-filter="sauce">Гострі соуси</button>
+        <button class="filter" data-filter="pepper">Мариновані перці</button>
+        <button class="filter" data-filter="special">Авторські смаки</button>
+        <button class="filter" data-filter="christmas">Різдвяна колекція</button>
+        <button class="filter" data-filter="gift">Подарункові набори</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="pepper" data-name="Пекельно гострий перець" data-price="370">
+          <div class="product-image"><img src="img/peppers.jpg" alt="Банка пекельно гострого перцю"><span class="ribbon">ХІТ</span><span class="heat">🔥🔥🔥🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">МАРИНОВАНІ ПЕРЦІ</div><h3>Пекельно гострий перець</h3><p>Яскравий мікс перців у маринаді. Для тих, хто любить, щоб було по-справжньому.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="sauce" data-name="Класичний гострий соус" data-price="370">
+          <div class="product-image"><img src="img/classic-sauce.jpg" alt="Класичний червоний гострий соус"><span class="heat">🔥🔥🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">ГОСТРИЙ СОУС</div><h3>Класичний гострий соус</h3><p>Насичений червоний соус із виразною перцевою гостротою. До м’яса, піци та закусок.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="sauce special" data-name="Вершковий гострий соус" data-price="370">
+          <div class="product-image"><img src="img/creamy-sauce.jpg" alt="Вершковий гострий соус"><span class="heat">🔥🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">АВТОРСЬКИЙ СОУС</div><h3>Вершковий гострий соус</h3><p>Кремова текстура, м’який вершковий смак і гострий характер. Для бургерів, картоплі та гриля.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="special" data-name="Диня в медовому оцті" data-price="370">
+          <div class="product-image"><img src="img/melon.jpg" alt="Диня в медовому оцті"><span class="heat">🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">НЕЗВИЧАЙНЕ ПОЄДНАННЯ</div><h3>Диня в медовому оцті</h3><p>Солодкість стиглої дині, медова кислинка та пікантний акцент. До сирів і м’яса.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="special" data-name="Цитрусове гостре варення" data-price="370">
+          <div class="product-image"><img src="img/citrus-jam.jpg" alt="Цитрусове гостре варення"><span class="heat">🔥🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">ГОСТРЕ ВАРЕННЯ</div><h3>Цитрусове гостре варення</h3><p>Цитрусова свіжість, солодкий смак і гострий післясмак. Спробуй із сиром або запеченим м’ясом.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card christmas-card" data-category="sauce christmas" data-name="Різдвяний гострий соус" data-price="370">
+          <div class="product-image"><img src="img/christmas-sauce.jpg" alt="Різдвяний гострий соус"><span class="ribbon christmas-ribbon">РІЗДВЯНА СЕРІЯ</span><span class="heat">🔥🔥🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">СЕЗОННА КОЛЕКЦІЯ</div><h3>Різдвяний гострий соус</h3><p>Святковий смак із пряним настроєм. Лімітована сезонна позиція — уточнюй наявність.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="pepper special" data-name="Перець асорті" data-price="370">
+          <div class="product-image"><img src="img/peppers.jpg" alt="Асорті гострих перців"><span class="heat">🔥🔥🔥🔥</span></div>
+          <div class="product-info"><div class="product-type">АСОРТІ ПЕРЦІВ</div><h3>Перець асорті</h3><p>Різні форми, кольори й характер. Яскрава закуска для столу та гарячих страв.</p><div class="product-bottom"><b>370 ₴</b><small>до 300 г</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="gift christmas" data-name="Святковий набір" data-price="1110">
+          <div class="product-image"><img src="img/gift-set.jpg" alt="Святковий подарунковий набір"><span class="ribbon christmas-ribbon">ДЛЯ СВЯТ</span></div>
+          <div class="product-info"><div class="product-type">ПОДАРУНКОВИЙ НАБІР</div><h3>Святковий набір «Вогонь під ялинку»</h3><p>Добірка перців і соусів у святковому оформленні. Склад можна погодити під час замовлення.</p><div class="product-bottom"><b>від 1 110 ₴</b><small>набір</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+        <article class="product-card" data-category="gift" data-name="Подарунковий бокс для справжніх чоловіків" data-price="1480">
+          <div class="product-image"><img src="img/gift-set.jpg" alt="Чорний подарунковий бокс із гострими соусами"><span class="ribbon">ДЛЯ НЬОГО</span></div>
+          <div class="product-info"><div class="product-type">ПРЕМІАЛЬНИЙ ПОДАРУНОК</div><h3>Бокс «Для справжніх чоловіків»</h3><p>Кілька позицій у фірмовому оформленні. Подарунок, який точно не назвеш нудним.</p><div class="product-bottom"><b>від 1 480 ₴</b><small>набір</small></div><button class="add-button">ДОДАТИ ДО КОШИКА <span>＋</span></button></div>
+        </article>
+      </div>
+      <p class="catalog-footnote">Ціни та вагу стандартних банок наведено як стартову пропозицію. Фактичний склад, гостроту, наявність і вагу кожної партії підтверджує продавець.</p>
+    </section>
+
+    <section class="christmas section" id="sets">
+      <div class="christmas-photo"><img src="img/gift-box.jpg" alt="Преміальний подарунковий бокс із перцями та соусами"></div>
+      <div class="christmas-copy"><div class="eyebrow">ЗИМОВА КОЛЕКЦІЯ · ПОДАРУНКИ З ХАРАКТЕРОМ</div><h2>ПІД ЯЛИНКОЮ<br><em>БУДЕ ГАРЯЧЕ.</em></h2><p>Різдвяні набори, гострі соуси та незвичайні делікатеси. Збери подарунок для друга, брата, колеги або людини, яку вже нічим не здивуєш.</p><ul><li>Добірка гострих перців</li><li>Авторські соуси та сезонні смаки</li><li>Подарункова коробка з оформленням</li><li>Можливість зібрати власний набір</li></ul><a class="btn btn-fire" href="#order">ЗАМОВИТИ СВЯТКОВИЙ НАБІР ↗</a></div>
+    </section>
+
+    <section class="heat-section section" id="about">
+      <div class="section-heading"><div class="eyebrow">НЕ ВСЕ ВИМІРЮЄТЬСЯ СКОВІЛЛЯМИ</div><h2>ОБИРАЙ СВІЙ <em>РІВЕНЬ ВОГНЮ</em></h2><p>Починай обережно. Гострота відчувається по-різному, а смак має залишатися враженням, а не випробуванням.</p></div>
+      <div class="heat-levels"><div><span class="pepper-icon mild">🌶</span><b>ЛЕГКА</b><small>Для знайомства</small></div><div><span class="pepper-icon">🌶🌶</span><b>СЕРЕДНЯ</b><small>Відчутна пікантність</small></div><div><span class="pepper-icon hot">🌶🌶🌶</span><b>ГОСТРА</b><small>Для любителів гострого</small></div><div><span class="pepper-icon inferno">🌶🌶🌶🌶</span><b>ПЕКЕЛЬНА</b><small>Для досвідчених</small></div></div>
+    </section>
+
+    <section class="story section">
+      <div class="story-copy"><div class="eyebrow">БІЛЬШЕ, НІЖ ПРОСТО ПЕРЕЦЬ</div><h2>ГОСТРОТА — ЦЕ<br><em>ТІЛЬКИ ПОЧАТОК.</em></h2><p>У цій колекції є місце не лише для пекучих перців. Тут зустрічаються солодке, кисле, вершкове, пряне й гостре. Саме контраст робить смак цікавим.</p><p>Обирай соус до страви, незвичайний делікатес до сирної тарілки або подарунок для людини, яка любить відкривати нове.</p><a href="#catalog" class="text-link">ПЕРЕГЛЯНУТИ КАТАЛОГ <span>→</span></a></div>
+      <div class="story-stats"><div><b>300 г</b><small>Формат стандартної банки</small></div><div><b>370 ₴</b><small>Стартова ціна банки</small></div><div><b>9+</b><small>Смакових позицій у каталозі</small></div><div><b>🔥</b><small>Характер у кожній банці</small></div></div>
+    </section>
+
+    <section class="delivery section" id="delivery">
+      <div class="section-heading"><div class="eyebrow">ВІД ЗАМОВЛЕННЯ ДО ТВОГО СТОЛУ</div><h2>ЯК ОТРИМАТИ <em>СВОЄ ЗАМОВЛЕННЯ</em></h2></div>
+      <div class="delivery-steps"><div><b>01</b><h3>ОБЕРИ СМАК</h3><p>Додай у кошик соуси, перці або подарунковий набір.</p></div><div><b>02</b><h3>ЗАЛИШ ЗАЯВКУ</h3><p>Вкажи контакт і місто. Ми підтвердимо наявність та деталі.</p></div><div><b>03</b><h3>ОТРИМАЙ</h3><p>Узгодимо спосіб доставки, оплату та відправлення.</p></div></div>
+    </section>
+
+    <section class="order-section section" id="order">
+      <div class="order-intro"><div class="eyebrow">СТІЛ ЗАМОВЛЕНЬ</div><h2>ГОТОВИЙ<br><em>ДО ВОГНЮ?</em></h2><p>Залиш заявку — кошик і твої побажання автоматично потраплять у повідомлення.</p><a class="order-phone" href="tel:+380638417206">☎ +380 63 841 72 06</a><small>Натискаючи «Надіслати», ти відкриваєш WhatsApp із готовим текстом замовлення.</small></div>
+      <form class="order-form" id="orderForm">
+        <label>ТВОЄ ІМ’Я<input name="name" required placeholder="Як до тебе звертатися?"></label>
+        <label>ТЕЛЕФОН<input name="phone" required placeholder="+380 ..."></label>
+        <label>МІСТО<input name="city" placeholder="Місто доставки"></label>
+        <label>ТИП ЗАМОВЛЕННЯ<select name="kind"><option>Замовлення з кошика</option><option>Підібрати подарунковий набір</option><option>Проконсультувати щодо гостроти</option><option>Оптове замовлення</option></select></label>
+        <label class="wide">КОМЕНТАР<textarea name="comment" rows="3" placeholder="Побажання, кількість, питання..."></textarea></label>
+        <button class="btn btn-fire wide" type="submit">НАДІСЛАТИ ЗАМОВЛЕННЯ <span>↗</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="footer-main"><a class="brand" href="#home"><span class="brand-mark">☠</span><span><b>СЛЬОЗИ</b><small>КРАФТОВІ ГОСТРІ СОУСИ</small></span></a><p>ВИ БУДЕТЕ ПЛАКАТИ.<br><strong>МИ ПОПЕРЕДЖАЛИ.</strong></p><div><small>СТІЛ ЗАМОВЛЕНЬ</small><a href="tel:+380638417206">+380 63 841 72 06</a></div></div>
+    <div class="footer-bottom"><span>© 2026 СЛЬОЗИ. Усі права захищені.</span><span>Гострі смаки. Чесні попередження.</span><a href="#home">НА ПОЧАТОК ↑</a></div>
+  </footer>
+
+  <!-- Скелет-маскот: проходить сторінкою, зупиняється та махає рукою -->
+  <div class="walking-skeleton" id="skeleton" aria-hidden="true">
+    <div class="skeleton-bubble">НЕ БІЙСЯ. ЦЕ ЛИШЕ ПЕРЕЦЬ.</div>
+    <svg viewBox="0 0 100 180" class="skeleton-svg">
+      <g class="skull">
+        <path d="M50 7 C28 7 19 22 22 42 C24 55 34 62 40 65 L40 75 L60 75 L60 65 C70 61 79 51 79 38 C80 19 68 7 50 7Z" fill="#e8dfd1" stroke="#171311" stroke-width="3"/>
+        <path d="M31 34 Q40 22 47 36 Q43 48 32 45Z M54 36 Q65 22 72 35 Q70 47 57 46Z" fill="#171311"/>
+        <path d="M48 48 L53 48 L50 56Z" fill="#171311"/>
+        <path d="M39 62 L61 62 L60 76 L40 76Z" fill="#e8dfd1" stroke="#171311" stroke-width="2"/>
+        <path d="M43 63 V74 M49 63 V75 M55 63 V75" stroke="#171311" stroke-width="2"/>
+      </g>
+      <path d="M40 78 L60 78 L64 116 L36 116Z" fill="#171311" stroke="#e8dfd1" stroke-width="3"/>
+      <path d="M43 84 L57 84 M42 96 L58 96 M41 108 L59 108" stroke="#e8dfd1" stroke-width="2"/>
+      <g class="sk-arm arm-left"><path d="M39 82 L24 103 L14 120" fill="none" stroke="#e8dfd1" stroke-width="6" stroke-linecap="round"/><circle cx="14" cy="120" r="5" fill="#e8dfd1"/></g>
+      <g class="sk-arm arm-right"><path d="M61 82 L77 99 L84 116" fill="none" stroke="#e8dfd1" stroke-width="6" stroke-linecap="round"/><circle cx="84" cy="116" r="5" fill="#e8dfd1"/></g>
+      <g class="sk-leg leg-left"><path d="M43 115 L37 143 L28 166" fill="none" stroke="#e8dfd1" stroke-width="7" stroke-linecap="round"/><path d="M28 166 L16 170" stroke="#e8dfd1" stroke-width="6" stroke-linecap="round"/></g>
+      <g class="sk-leg leg-right"><path d="M57 115 L64 143 L72 166" fill="none" stroke="#e8dfd1" stroke-width="7" stroke-linecap="round"/><path d="M72 166 L84 170" stroke="#e8dfd1" stroke-width="6" stroke-linecap="round"/></g>
+      <path d="M39 79 L61 79" stroke="#e8dfd1" stroke-width="4"/>
+    </svg>
+    <span class="skeleton-flame">🔥</span>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
